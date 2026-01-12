@@ -1,0 +1,23 @@
+{
+  "name": "cping/pfdjk",
+  "description": "Unified affiliate SDK for Taobao, JD, PDD, and VIP",
+  "type": "library",
+  "license": "MIT",
+  "require": {
+    "php": ">=7.4",
+    "ext-json": "*",
+    "ext-curl": "*"
+  },
+  "autoload": {
+    "psr-4": {
+      "Cping\\Pfdjk\\": "src/"
+    }
+  },
+  "autoload-dev": {
+    "psr-4": {
+      "Cping\\Pfdjk\\Tests\\": "tests/"
+    }
+  },
+  "minimum-stability": "stable",
+  "prefer-stable": true
+}
